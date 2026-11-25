@@ -1,0 +1,30 @@
+# Python virtual environments & cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables
+.env
+.env.*
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated sample databases / logs (keep Day_14/expenses.sqlite)
+*.db
+*.sqlite3
+Day_10/notes_demo.txt
+Day_10/txn_log.txt
+Day_10/expenses_sample.csv
+Day_10/expenses_sample.json
