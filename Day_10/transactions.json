@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "type": "Expense",
+        "category": "Food",
+        "amount": 500
+    },
+    {
+        "id": 2,
+        "type": "Expense",
+        "category": "Travel",
+        "amount": 300
+    },
+    {
+        "id": 3,
+        "type": "Income",
+        "category": "Salary",
+        "amount": 30000
+    },
+    {
+        "id": 4,
+        "type": "Expense",
+        "category": "Shopping",
+        "amount": 1200
+    }
+]
