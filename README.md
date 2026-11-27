@@ -28,6 +28,12 @@ Daily hands-on practice scripts and mini-projects built around a personal financ
 | 13 | DSA: Big-O, arrays/lists, linear search, binary search, sorting fundamentals | Search & Sort Transaction Records | [Day_13](./Day_13) |
 | 14 | SQL basics (SQLite): databases, tables, `SELECT`, `WHERE`, `ORDER BY`, `LIMIT`; Week 2 assessment | SQL Expense Database | [Day_14](./Day_14) |
 
+### Week 3 — NumPy & Data Handling
+
+| Day | Concepts Covered | Practical Task | Folder |
+| --- | --- | --- | --- |
+| 15 | NumPy arrays, indexing/slicing, stats, matrix ops, transpose/reshape, boolean filtering, `axis` calculations | NumPy Expense Matrix Assessment | [Day_15](./Day_15) |
+
 ## Running Locally
 
 ```bash
