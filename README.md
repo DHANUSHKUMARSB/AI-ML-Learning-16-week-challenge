@@ -33,6 +33,7 @@ Daily hands-on practice scripts and mini-projects built around a personal financ
 | Day | Concepts Covered | Practical Task | Folder |
 | --- | --- | --- | --- |
 | 15 | NumPy arrays, indexing/slicing, stats, matrix ops, transpose/reshape, boolean filtering, `axis` calculations | NumPy Expense Matrix Assessment | [Day_15](./Day_15) |
+| 16 | Mean/median/mode, skewness & distributions, percentiles & interpolation, quartiles (Q1–Q3), IQR, 1.5×IQR outlier detection | Spending Distribution Analysis | [Day_16](./Day_16) |
 
 ## Running Locally
 
